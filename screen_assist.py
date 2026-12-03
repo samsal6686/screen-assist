@@ -624,6 +624,13 @@ class App:
 
 
 def main() -> None:
+    if BACKEND == "claude":
+        try:
+            import anthropic  # noqa: F401  # pylint: disable=import-outside-toplevel,unused-import
+        except ImportError:
+            raise SystemExit(  # pylint: disable=raise-missing-from
+                "API key mode needs the anthropic package (Python 3.10+): "
+                ".venv/bin/pip install anthropic") from None
     if BACKEND == "claude" and not os.environ.get("ANTHROPIC_API_KEY"):
         raise SystemExit("Set ANTHROPIC_API_KEY first (or run with SA_BACKEND=cli).")
     if BACKEND not in ("claude", "ollama") and find_claude_cli() is None:

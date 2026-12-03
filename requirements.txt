@@ -1,4 +1,6 @@
-anthropic>=2.16
 pynput
 pillow
-pyobjc-framework-Cocoa
+pyobjc-framework-Cocoa; python_version >= "3.10"
+pyobjc-framework-Cocoa<12; python_version < "3.10"   # last version for Apple's built-in Python 3.9
+# only needed for SA_BACKEND=claude (API key mode); needs Python 3.10 or newer
+anthropic>=2.16; python_version >= "3.10"

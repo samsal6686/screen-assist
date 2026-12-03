@@ -2,6 +2,9 @@
 
 Screenshot → AI answer helper for macOS.
 
+> **New to Terminal or coding?** Follow the step-by-step guide in
+> [GETTING_STARTED.md](GETTING_STARTED.md). It covers everything you need to install.
+
 **Click the viewfinder icon in the menu bar** (top right of the screen) and pick what
 kind of answer you want:
 
@@ -16,7 +19,7 @@ into a popover under the icon. The popover stays open until you ask the next que
 ## Requirements
 
 - A Mac (macOS only: it uses the menu bar and `screencapture`)
-- Python 3.10 or newer
+- Python 3.9 or newer (the one in Apple's developer tools, `xcode-select --install`, works)
 - One of these for the AI:
   - [Claude Code](https://claude.com/claude-code) installed and logged in (default: uses
     your Claude subscription, no API key needed), or
